@@ -1,10 +1,10 @@
 {
   "name": "onefeedapi",
-  "version": "0.1.0",
-  "description": "Search the OneFeedAPI catalog and inspect endpoint contracts",
+  "version": "0.1.1",
+  "description": "Find Xiaohongshu, Douyin and WeChat API parameters and prices from your terminal without an API key.",
   "type": "module",
   "author": "OneFeedAPI",
-  "homepage": "https://onefeedapi.com/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-cli",
+  "homepage": "https://onefeedapi.com/?utm_source=npm&utm_medium=referral&utm_campaign=onefeedapi-cli",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/onefeedapi/onefeedapi-cli.git"
@@ -20,5 +20,13 @@
   },
   "files": [
     "cli.js"
+  ],
+  "keywords": [
+    "onefeedapi",
+    "social-media",
+    "xiaohongshu",
+    "douyin",
+    "wechat",
+    "cli"
   ]
 }

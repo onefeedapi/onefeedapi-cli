@@ -1,12 +1,13 @@
 # OneFeedAPI CLI
 
-Explore capabilities without spending credits or setting an API key. Requires Node.js 20+. Clone this repository and run:
+[onefeedapi on npm](https://www.npmjs.com/package/onefeedapi) · Find Xiaohongshu, Douyin and WeChat API parameters and prices from your terminal without an API key.
+
+Explore capabilities without spending credits or setting an API key. Requires Node.js 20+. Run directly with npx:
 
 ```sh
-node cli.js find 抖音 星图
-node cli.js describe douyin.xingtu.creators.search
-node cli.js list
-node --test
+npx -y onefeedapi find 抖音 星图
+npx -y onefeedapi describe douyin.xingtu.creators.search
+npx -y onefeedapi list
 ```
 
 Set ONEFEED_CATALOG_FILE to a saved /v1/catalog JSON response to work offline.
