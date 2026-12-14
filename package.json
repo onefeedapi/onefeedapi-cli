@@ -1,0 +1,24 @@
+{
+  "name": "onefeedapi",
+  "version": "0.1.0",
+  "description": "Search the OneFeedAPI catalog and inspect endpoint contracts",
+  "type": "module",
+  "author": "OneFeedAPI",
+  "homepage": "https://onefeedapi.com/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onefeedapi/onefeedapi-cli.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "bin": {
+    "onefeedapi": "cli.js"
+  },
+  "files": [
+    "cli.js"
+  ]
+}

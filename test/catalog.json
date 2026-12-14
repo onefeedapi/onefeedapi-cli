@@ -1,0 +1,10 @@
+{
+  "data": {
+    "capabilities": [
+      {
+        "id": "douyin.videos.search",
+        "title_zh": "抖音"
+      }
+    ]
+  }
+}
