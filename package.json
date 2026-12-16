@@ -1,6 +1,6 @@
 {
   "name": "onefeedapi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Find Xiaohongshu, Douyin and WeChat API parameters and prices from your terminal without an API key.",
   "type": "module",
   "author": "OneFeedAPI",

@@ -8,7 +8,7 @@ if (!['find','describe','list'].includes(command)) {
 try {
   const catalog = process.env.ONEFEED_CATALOG_FILE
     ? JSON.parse(await readFile(process.env.ONEFEED_CATALOG_FILE,'utf8'))
-    : await (await fetch('https://onefeedapi.com/v1/catalog',{signal:AbortSignal.timeout(15000)})).json();
+    : await (await fetch('https://onefeedapi.com/v1/catalog',{headers:{"X-Source":"npm-cli"},signal:AbortSignal.timeout(15000)})).json();
   const entries = catalog.data.capabilities;
   if(command === 'describe') {
     const item = entries.find(c=>c.id===terms[0]);
