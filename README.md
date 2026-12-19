@@ -19,3 +19,9 @@ Set ONEFEED_CATALOG_FILE to a saved /v1/catalog JSON response to work offline.
 Contact: support@onefeedapi.com
 
 Requests include the fixed X-Source label npm-cli for aggregate client statistics. No device identifier is generated. [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=package&utm_campaign=npm-cli)
+
+**[从中文关键词定位 API](https://onefeedapi.com/docs/cli/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-cli&utm_content=field_note)**
+
+查找「星图」后，按目标区分达人检索和作品分析。对照操作编号查看必填参数，再交给应用代码。
+
+Copy the operation ID from find into describe before writing a request.
