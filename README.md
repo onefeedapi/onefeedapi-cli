@@ -41,3 +41,13 @@ Requests include the fixed X-Source label npm-cli for aggregate client statistic
 查找「星图」后，按目标区分达人检索和作品分析。对照操作编号查看必填参数，再交给应用代码。
 
 Copy the operation ID from find into describe before writing a request.
+
+## [核对星图商单用词 · Check a creator brief](https://github.com/onefeedapi/skills/blob/main/xingtu-brief-vocabulary/SKILL.md)
+
+把已保存的关键词交给助手。简报要找露营炉具，达人只提到帐篷和徒步时，标作场景相关，保留产品证据缺失的结论。
+
+Give the agent a saved keyword list. For a camping stove brief, tents and hiking support the setting but leave the product match unverified.
+
+```sh
+npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary
+```

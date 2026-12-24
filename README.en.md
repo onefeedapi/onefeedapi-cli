@@ -31,3 +31,11 @@ Catalog excerpt for identifying the operation. Read the current quote before run
 Use only public data you are authorized to process. Sample records are fictional. Live calls may incur charges. Review the price and set a budget before requesting another page.
 
 [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-cli&utm_content=guide_en&capability=douyin.xingtu.creators.search) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-cli&utm_content=guide_en)
+
+## [Check a creator brief](https://github.com/onefeedapi/skills/blob/main/xingtu-brief-vocabulary/SKILL.md)
+
+Give the agent a saved keyword list. For a camping stove brief, tents and hiking support the setting but leave the product match unverified.
+
+```sh
+npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary
+```
