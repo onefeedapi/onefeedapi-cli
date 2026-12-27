@@ -1,5 +1,17 @@
 # Inspect Xingtu creator search pricing from the CLI
 
+### Inspect RedNote search and WeChat transcription from a terminal
+
+[OneFeedAPI CLI on npm](https://www.npmjs.com/package/onefeedapi) · Node 20+ · public catalog only. No key or balance needed.
+
+```sh
+npx onefeedapi find xiaohongshu notes
+npx onefeedapi describe xiaohongshu.notes.search
+npx onefeedapi describe wechat_channels.videos.transcript.get
+```
+
+The first command narrows the catalog. The second shows the search parameters. The last lets you distinguish a share URL from a job receipt before automating transcripts. Use the full pricing rules for duration-based jobs. For live exports, choose the [Node SDK](https://github.com/onefeedapi/onefeedapi-js) or [Python video tools](https://github.com/onefeedapi/onefeedapi-python/blob/main/exporters/RESEARCH.md).
+
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
 Run describe before scripting a shortlist. Verify the path, request schema and maximum charge. The CLI reads the catalog. Getting creator records requires a separate authorized request.

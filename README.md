@@ -1,5 +1,17 @@
 # 用命令行查询抖音星图达人搜索参数和价格 · Inspect Xingtu creator search pricing from the CLI
 
+### Inspect RedNote search and WeChat transcription from a terminal
+
+[OneFeedAPI CLI on npm](https://www.npmjs.com/package/onefeedapi) · Node 20+ · public catalog only. No key or balance needed.
+
+```sh
+npx onefeedapi find xiaohongshu notes
+npx onefeedapi describe xiaohongshu.notes.search
+npx onefeedapi describe wechat_channels.videos.transcript.get
+```
+
+The first command narrows the catalog. The second shows the search parameters. The last lets you distinguish a share URL from a job receipt before automating transcripts. Use the full pricing rules for duration-based jobs. For live exports, choose the [Node SDK](https://github.com/onefeedapi/onefeedapi-js) or [Python video tools](https://github.com/onefeedapi/onefeedapi-python/blob/main/exporters/RESEARCH.md).
+
 OneFeedAPI 提供小红书笔记搜索、抖音热榜和微信公众号文章查询等 296 项接口，覆盖 22 个平台。可先查看[实时价格](https://onefeedapi.com/zh/pricing/)，再决定是否调用。请求失败不扣费。成功返回空列表可能计费，批量任务按成功子请求结算。
 
 Search RedNote notes, check Douyin trends or retrieve WeChat articles across 22 platforms and 296 operations. Check [live prices](https://onefeedapi.com/pricing/) before making a request. Failed requests are free. Successful empty pages can cost credits. Batch jobs charge only for successful components.
